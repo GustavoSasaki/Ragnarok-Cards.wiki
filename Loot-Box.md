@@ -3,7 +3,6 @@
 When activated create a already seen Ragnarok Card.
 
 ---
-#### Craft:
-1 chest and 3 Ragnarok Cards
+**Craft:** 1 chest and 3 Ragnarok Cards
 
 ![](https://i.imgur.com/Fxh6iKV.png)
