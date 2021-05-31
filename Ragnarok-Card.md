@@ -12,7 +12,7 @@ Every Ragnarok Card is only obtain by:
 ---
 # Effects #
 
-
+*Same type of cards [stacks](https://github.com/GustavoSasaki/Ragnarok-Cards/wiki/Stacking) in a additive form
 | Card    | Drop Rate|Positive Effect | Negative Effect  |
 | -------------| ---|-----| -----|
 | Blaze   | 4%|1% chance to set enemy on fire for 5 seconds <br><br>30% chance to extend 5 seconds of burning for enemy already on fire | Extra 30% knock back under water |
