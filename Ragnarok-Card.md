@@ -1,9 +1,11 @@
-![teste](https://i.imgur.com/fQROiGh.png)
-Ragnarok Cards grants their effects while inside the active [Ragnarok Bag](https://github.com/GustavoSasaki/Ragnarok-Cards/wiki/Ragnarok-Bag) in the player inventory.
+![teste](https://i.imgur.com/X5Xmnhb.png)
 
 
-They are only obtain by:
-- Being dropped by their respective mob
+A Ragnarok Card grant its effects while inside the active [Ragnarok Bag](https://github.com/GustavoSasaki/Ragnarok-Cards/wiki/Ragnarok-Bag) in the player inventory.
+
+
+Every Ragnarok Card is only obtain by:
+- Being dropped by its respective mob
 - Using [Loot Box](https://github.com/GustavoSasaki/Ragnarok-Cards/wiki/Ragnarok-Bag)
 
 
