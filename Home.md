@@ -12,7 +12,9 @@ Examples:
 - Zombie Piglin: the player have 4% chance to deal 3x damage, but have 2% chance to receive 3x damage
 [Here](https://github.com/GustavoSasaki/Ragnarok-Cards/wiki/Ragnarok-Card#effects) is the table of effects
 
-To equip a Ragnarok Card just put It inside a [Ragnarok Bag](https://github.com/GustavoSasaki/Ragnarok-Cards/wiki/Ragnarok-Bag) in your inventory. (Click in the link for more detail)
+*To equip a Ragnarok Card just put It inside a [Ragnarok Bag](https://github.com/GustavoSasaki/Ragnarok-Cards/wiki/Ragnarok-Bag) in your inventory. (Click in the link for more detail)
+
+
 ---
 
 Also, since every vanilla mob (at least in the future updates) have a really rare chance to drop its unique Ragnarok Card, this mod gives to the players a new goals, collect all the Ragnarok Cards and makes more rewarding exploring and killing mobs (especially useless ones, such as bats).
