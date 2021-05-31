@@ -2,9 +2,11 @@
 
 Ragnarok Bag stores Ragnarok Cards.
 
-If a Ragnarok Bag is open, It will become active and the effects of the cards inside It will be granted to the player while the bag is in the player inventory
+If a Ragnarok Bag is open, It will become active for the player.
+
+The Player receive the effects of the cards inside the active Ragnarok Bag while It is in the inventory
 
 ---
-**Craft:
+**Craft:**
 
 ![Craft](https://i.imgur.com/ZEkHB3s.png)
