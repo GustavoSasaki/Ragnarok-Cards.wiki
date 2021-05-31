@@ -1,4 +1,4 @@
-![A Ragnarok Card](https://imgur.com/fQROiGh)
+![teste](https://i.imgur.com/fQROiGh.png)
 Ragnarok Cards are drop by mobs with their respective names.
 Their effect are granted when store in the active Ragnarok Bag inside the player Inventory
 
