@@ -1,5 +1,9 @@
+![A Ragnarok Card](https://media.forgecdn.net/attachments/368/68/creeper_card.png)
+Ragnarok Cards are drop by mobs with their respective names.
+Their effect are granted when store in the active Ragnarok Bag inside the player Inventory
+
 | Card    | Drop Rate|Positive Effect | Negative Effect  |
-| -------------| ---|:-----:| -----:|
+| -------------| ---|-----| -----|
 | Blaze   | 4%|1% chance to set enemy on fire for 5 seconds <br><br>30% chance to extend 5 seconds of burning for enemy already on fire | Extra 30% knock back under water |
 | Cave Spider   | 6%| 4% chance to add poison with melee weapons      |   Bane against arthropods |
 | Creeper| 3%|  20% chance to nullify explosion damage and cause one explosion yourself|   4% chance to took an arrow in the knee |
@@ -13,3 +17,6 @@
 | Spider| 3%|  Bane of arthropods |  |
 | Witch| 10%|  Multiplies damage by 1.2 for each effect in the enemy with melee weapons | 3% chance with close range weapons to apply random effect in the user and the enemy |
 | Wither| 6%|  2% to apply whiter with melee weapons <br><br> Additional 50% damage against enemies with wither| Explosions deal 30% more damage |
+| Wolf| 10%|  Pets deal +1 damage <br><br> Pets have 20% chance to receive reduce damager| Receive 10% more damage from anything |
+| Zombie| 3%|  Additional 20% damage against undead| Llama deals 4x damage (be careful)
+| Zombie Piglin| 6%|  4% chance to deal 3x damage| 2% chance to receive 3x damage
